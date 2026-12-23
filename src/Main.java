@@ -68,7 +68,7 @@ public final class Main extends JFrame {
         JMenu help = new JMenu("Справка");
         JMenuItem about = new JMenuItem("О программе");
         about.addActionListener(event -> JOptionPane.showMessageDialog(this,
-                "Автор: Нацевский Матвей\nГруппа: " + System.getProperty("lab.group", "не указана"),
+                "Автор: Нацевский Матвей\nГруппа: 8",
                 "О программе", JOptionPane.INFORMATION_MESSAGE));
         help.add(about);
         bar.add(help);
